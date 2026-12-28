@@ -1,161 +1,127 @@
-<!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Najar Zamir - Creative Web Developer & AI Expert</title>
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        cyan: {
-                            400: '#22d3ee',
-                            500: '#06b6d4',
-                            600: '#0891b2',
-                        },
-                        purple: {
-                            400: '#c084fc',
-                            500: '#a855f7',
-                        },
-                        gray: {
-                            950: '#0a0a0a',
-                            900: '#1a1a1a',
-                            800: '#262626',
-                            700: '#3f3f46',
-                            600: '#52525b',
-                            400: '#a1a1aa',
-                            200: '#e4e4e7',
-                        }
-                    },
-                    boxShadow: {
-                        '3d': '0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05)',
-                    }
-                }
-            },
-            plugins: [
-                function({ addUtilities, theme }) {
-                    addUtilities({
-                        '.text-glow-cyan': {
-                            'text-shadow': `0 0 15px ${theme('colors.cyan.500')}99`, // ~60% opacity
-                        },
-                        '.text-glow-purple': {
-                            'text-shadow': `0 0 15px ${theme('colors.purple.500')}99`,
-                        },
-                        '.focus-glow-cyan:focus': {
-                            'box-shadow': `0 0 10px ${theme('colors.cyan.500')}80`, // ~50% opacity
-                            'border-color': theme('colors.cyan.400'),
-                        },
-                    }, ['responsive', 'hover', 'focus'])
-                }
-            ]
-        }
-    </script>
-    <style>
-        /* Custom styles for accessibility/fallback for text-shadow, not directly Tailwind */
-        /* This is for browsers that might not support CSS variables or specific text-shadow syntax well with Tailwind CDN */
-        /* For the most part, Tailwind's classes are sufficient */
-    </style>
-</head>
-<body class="bg-gray-950 text-gray-200 font-sans antialiased">
-
-    <!-- Navigation Bar -->
-    
-
-        <!-- Project -->
-      
-        <section id="Websites" class="py-12">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <h2 class="text-3xl sm:text-4xl font-bold text-center text-purple-400 mb-12 relative z-10">
-                    <span class="relative inline-block pb-2">
-                        Websites
-                        <span class="absolute bottom-0 left-0 w-full h-1 bg-cyan-400 rounded-full"></span>
-                    </span>
-                </h2>
-                <div class="flex flex-wrap justify-center gap-8">
-                     <div class="max-w-sm w-full bg-gray-800/50 backdrop-blur-lg border border-white/10 rounded-xl shadow-lg hover:shadow-[0_0_15px_theme(colors.purple.500/0.7)] hover:-translate-y-2 transition-all duration-300 ease-in-out overflow-hidden">
-                            <img src="https://raw.githubusercontent.com/Najar-Zamir/my-images/main/IMG_20260315_175411.jpg" alt="Le-Maple Restaurant" class="w-full h-48 object-cover">
-                            <div class="p-6">
-                                 <h2 class="text-xl font-semibold text-white mb-2">Vibe Code - Lovable</h2>
-                                <h3 class="text-xl font-semibold text-white mb-2">Le-Maple Restaurant</h3>
-                                <p class="text-gray-400 text-sm mb-4">With Lovable tool, I Designed and developed the Lemaple website, a responsive online platform showcasing the restaurant's menu, location, and contact information. Implemented a user-friendly interface with features like online menu browsing, location mapping, and contact form integration, enhancing customer engagement and driving business growth.</p>
-                                
-                                    <a href="https://lemaple.lovable.app/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-4 py-2 bg-cyan-600 text-white text-sm font-medium rounded-lg hover:bg-cyan-500 transition-colors duration-300 ease-in-out">
-                                        Visit
-                                    </a>
-                                
-                            </div>
-                        </div>
-                    
-                        <div class="max-w-sm w-full bg-gray-800/50 backdrop-blur-lg border border-white/10 rounded-xl shadow-lg hover:shadow-[0_0_15px_theme(colors.purple.500/0.7)] hover:-translate-y-2 transition-all duration-300 ease-in-out overflow-hidden">
-                            <img src="https://raw.githubusercontent.com/Najar-Zamir/my-images/main/IMG_20260213_194157.jpg" alt="Budget Stitch" class="w-full h-48 object-cover">
-                            <div class="p-6">
-                                <h3 class="text-xl font-semibold text-white mb-2">Budget Stitch</h3>
-                                <p class="text-gray-400 text-sm mb-4">Designed and developed Budget Stitch website, showcasing tailor services, portfolio, and contact info. Implemented a responsive design, enhancing user experience and driving business growth.</p>
-                                
-                                    <a href="https://najar-zamir.github.io/Budget-Stitch/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-4 py-2 bg-cyan-600 text-white text-sm font-medium rounded-lg hover:bg-cyan-500 transition-colors duration-300 ease-in-out">
-                                        Visit 
-                                    </a>
-                                
-                            </div>
-                        </div>
-
-                    
-                        <div class="max-w-sm w-full bg-gray-800/50 backdrop-blur-lg border border-white/10 rounded-xl shadow-lg hover:shadow-[0_0_15px_theme(colors.purple.500/0.7)] hover:-translate-y-2 transition-all duration-300 ease-in-out overflow-hidden">
-                            <img src="https://raw.githubusercontent.com/NajarZamir/Client-Uploads/main/IMG_20260215_204255.jpg" alt="My Beayty Hair Salon" class="w-full h-48 object-cover">
-                            <div class="p-6">
-                                <h3 class="text-xl font-semibold text-white mb-2">My Beayty Hair Salon</h3>
-                                <p class="text-gray-400 text-sm mb-4">Designed and developed a website for Hair Beauty Salon, showcasing services, pricing, and contact information. Implemented a responsive design with features like service galleries, appointment booking integration, and customer testimonials, enhancing user experience and driving business growth.</p>
-                                
-                                    <a href="https://najar-zamir.github.io/My-Beauty-Hair-Saloon/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-4 py-2 bg-cyan-600 text-white text-sm font-medium rounded-lg hover:bg-cyan-500 transition-colors duration-300 ease-in-out">
-                                        Visit
-                                    </a>
-                                
-                            </div>
-                        </div>
-                    
-                        <div class="max-w-sm w-full bg-gray-800/50 backdrop-blur-lg border border-white/10 rounded-xl shadow-lg hover:shadow-[0_0_15px_theme(colors.purple.500/0.7)] hover:-translate-y-2 transition-all duration-300 ease-in-out overflow-hidden">
-                            <img src="https://raw.githubusercontent.com/NajarZamir/Client-Uploads/main/IMG_20260215_204226.jpg" alt="Le-Maple Restaurant" class="w-full h-48 object-cover">
-                            <div class="p-6">
-                                <h3 class="text-xl font-semibold text-white mb-2">Le-Maple Restaurant</h3>
-                                <p class="text-gray-400 text-sm mb-4">Designed and developed the Lemaple website, a responsive online platform showcasing the restaurant's menu, location, and contact information. Implemented a user-friendly interface with features like online menu browsing, location mapping, and contact form integration, enhancing customer engagement and driving business growth.</p>
-                                
-                                    <a href="https://najar-zamir.github.io/Le-maple-restaurant/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-4 py-2 bg-cyan-600 text-white text-sm font-medium rounded-lg hover:bg-cyan-500 transition-colors duration-300 ease-in-out">
-                                        Visit
-                                    </a>
-                                
-                            </div>
-                        </div>
-                    
-                
-                      
-                    
-              
-                    
-                </div>
-            </div>
-            <div class="p-6">
-                                
-                                
-                                    <a href="https://najarzamir.in/index.html#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-4 py-2 bg-cyan-600 text-white text-sm font-medium rounded-lg hover:bg-pink-500 transition-colors duration-300 ease-in-out">
-                                        Return
-                                    </a>
-                                
-                            </div>
-        </section>
-            </main>
-
-    <!-- Footer -->
-    <footer class="bg-gray-900/80 backdrop-blur-md py-6 mt-12 border-t border-white/10">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-gray-400 text-sm">
-            <p>© 2024 Najar Zamir. All Rights Reserved.</p><p> Designed by 
-  <a href="https://wa.me/918492968959?text=Hello%20Najar%20Zamir" style="text-decoration: underline;"> Najar Zamir🔗 </a> </p>
-        </div>
-    </footer>
-
- 
-</body>
-</html>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Najar Zamir - Creative Web Developer &amp; AI Expert</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbfcfd;--card:#fff;--ink:#14181f;--mute:#5b6472;--line:#e3e7ed;--accent:#2447d8;--on:#fff;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1218;--card:#151a22;--ink:#eef1f6;--mute:#9aa4b5;--line:#262d39;--accent:#8ea6ff;--on:#0f1218;color-scheme:dark}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.7 Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none;transition:color .2s,background-color .2s,border-color .2s,opacity .2s}
+a:hover{color:var(--accent)}a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+img{max-width:100%;display:block}
+.hidden{display:none!important}
+nav{position:fixed;inset:0 0 auto;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
+nav>div,section>div,footer>div{max-width:1040px;margin:auto;padding:0 24px}
+nav>div>div{display:flex;justify-content:space-between;align-items:center;height:64px}
+nav>div>div>a{font-weight:700;font-size:18px}
+nav>div>div>div:first-of-type{display:flex;gap:26px;font-size:14px;color:var(--mute)}
+#mobile-menu-button{display:none;background:none;border:0;color:var(--ink);padding:8px}
+#mobile-menu-button svg{width:24px;height:24px;display:block}#mobile-menu-button span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#mobile-menu{padding:8px 24px 16px;border-top:1px solid var(--line)}#mobile-menu a{display:block;padding:8px 0}
+main{padding-top:64px}
+section{padding:72px 0;border-bottom:1px solid var(--line)}
+#hero{padding:96px 0}
+#hero>div{display:grid;grid-template-columns:1fr 300px;gap:72px;align-items:center}
+#hero>div>div:first-child{order:2;aspect-ratio:4/5;border-radius:16px;overflow:hidden}
+#hero>div>div:first-child img{width:100%;height:100%;object-fit:cover}
+h1{font-size:clamp(36px,6vw,58px);line-height:1.1;letter-spacing:-.035em;margin-bottom:12px}
+#hero p{color:var(--mute);max-width:60ch}
+#hero p:nth-of-type(1){font-size:20px;color:var(--accent);font-weight:600;min-height:34px}
+#animated-profession{display:inline-block;transition:opacity .5s,transform .5s}
+.opacity-0{opacity:0}.-translate-y-4{transform:translateY(-8px)}
+#hero p:nth-of-type(2){font-size:24px;line-height:1.4;color:var(--ink);font-weight:500;margin:20px 0 12px}
+#hero>div>div:last-child>div:nth-of-type(1){display:flex;flex-wrap:wrap;gap:12px;margin:32px 0}
+#hero>div>div:last-child>div:nth-of-type(1) a{padding:11px 24px;border:1px solid var(--line);border-radius:8px;font-weight:600;font-size:15px}
+#hero>div>div:last-child>div:nth-of-type(1) a:first-child{background:var(--accent);border-color:var(--accent);color:var(--on)}
+#hero>div>div:last-child>div:nth-of-type(1) a:hover{opacity:.82}
+#hero>div>div:last-child>div:nth-of-type(2){display:flex;gap:20px;color:var(--mute)}
+#hero svg{width:20px;height:20px}
+h2{font-size:28px;letter-spacing:-.02em;margin-bottom:32px}
+#skills>div>div,#tools>div>div{display:flex;flex-wrap:wrap;gap:10px}
+#skills>div>div>div,#tools>div>div>div{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:7px 16px;font-size:14px}
+#projects>div>div{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:24px}
+#projects>div>div>div{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:border-color .2s}
+#projects>div>div>div:hover{border-color:var(--accent)}
+#projects img{width:100%;height:180px;object-fit:cover}
+#projects>div>div>div>div{padding:20px;display:flex;flex-direction:column;flex:1}
+h3{font-size:17px;line-height:1.45}
+#projects p{color:var(--mute);font-size:14px;margin:8px 0 16px;flex:1}
+#projects a{color:var(--accent);font-weight:600;font-size:14px}#projects a:hover{text-decoration:underline}
+#experience>div>div>div{padding:28px 0;border-top:1px solid var(--line)}
+#experience>div>div>div>div{display:flex;gap:24px;align-items:flex-start}
+#experience img{width:64px;height:64px;border-radius:50%;object-fit:cover}
+#experience h3 a{color:var(--accent)}#experience p{color:var(--mute);font-size:14px;max-width:70ch}
+#qualifications>div>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:32px}
+#qualifications>div>div>div{border-top:2px solid var(--ink);padding-top:16px}
+#qualifications p{color:var(--mute);font-size:14px}
+#contact>div>div:first-child{display:flex;gap:12px;align-items:center}#contact h2{margin:0}
+#contact>div>div:first-child>div{display:none}
+#contact>div>div:last-child{margin-top:16px}#contact p{color:var(--mute);max-width:52ch}
+#contact>div>div:last-child>div{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:24px}
+#contact>div>div:last-child>div a{display:flex;align-items:center;gap:8px;font-weight:600}
+#contact svg{width:18px;height:18px}
+footer{padding:32px 0;color:var(--mute);font-size:13px}footer a{text-decoration:underline}
+@media(max-width:860px){nav>div>div>div:first-of-type{display:none}#mobile-menu-button{display:block}}
+@media(min-width:861px){#mobile-menu{display:none}}
+@media(max-width:720px){#hero{padding:48px 0}#hero>div{grid-template-columns:1fr;gap:32px}#hero>div>div:first-child{order:0;width:200px;aspect-ratio:1}section{padding:52px 0}#experience>div>div>div>div{flex-direction:column;gap:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head><body>
+<nav><div><div><a href="index.html">Najar Zamir</a><a href="index.html#projects">← Back to projects</a></div></div></nav>
+<main><section id="projects"><div><h2>Websites</h2><div><div><a href="https://lemaple.lovable.app/" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/Najar-Zamir/my-images/main/IMG_20260315_175411.jpg" alt="Le-Maple Restaurant"></a><div><small style="color:var(--a2);font-weight:700">Vibe Code - Lovable</small><h3>Le-Maple Restaurant</h3><a href="https://lemaple.lovable.app/" target="_blank" rel="noopener noreferrer">Visit →</a></div></div><div><a href="https://najar-zamir.github.io/Budget-Stitch/" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/Najar-Zamir/my-images/main/IMG_20260213_194157.jpg" alt="Budget Stitch"></a><div><h3>Budget Stitch</h3><a href="https://najar-zamir.github.io/Budget-Stitch/" target="_blank" rel="noopener noreferrer">Visit →</a></div></div><div><a href="https://najar-zamir.github.io/My-Beauty-Hair-Saloon/" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/NajarZamir/Client-Uploads/main/IMG_20260215_204255.jpg" alt="My Beayty Hair Salon"></a><div><h3>My Beayty Hair Salon</h3><a href="https://najar-zamir.github.io/My-Beauty-Hair-Saloon/" target="_blank" rel="noopener noreferrer">Visit →</a></div></div><div><a href="https://najar-zamir.github.io/Le-maple-restaurant/" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/NajarZamir/Client-Uploads/main/IMG_20260215_204226.jpg" alt="Le-Maple Restaurant"></a><div><h3>Le-Maple Restaurant</h3><a href="https://najar-zamir.github.io/Le-maple-restaurant/" target="_blank" rel="noopener noreferrer">Visit →</a></div></div></div><p style="text-align:center;margin-top:40px"><a href="https://najarzamir.in/index.html#" style="display:inline-block;padding:12px 30px;border-radius:99px;background:linear-gradient(90deg,#2447d8,#8b3df0);color:#fff;font-weight:600">Return</a></p></div></section></main>
+<footer><div><p>© 2024 Najar Zamir. All Rights Reserved.</p><p>Designed by <a href="https://wa.me/918492968959?text=Hello%20Najar%20Zamir" target="_blank" rel="noopener noreferrer">Najar Zamir🔗</a></p></div></footer>
+<style>
+:root{--a2:#8b3df0}
+body::before{content:"";position:fixed;inset:-20%;z-index:-1;pointer-events:none;background:radial-gradient(circle at 20% 20%,#2447d833,transparent 35%),radial-gradient(circle at 80% 70%,#8b3df02b,transparent 35%);animation:drift 16s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(6%,-5%) scale(1.1)}}
+#bar{position:fixed;top:0;left:0;height:3px;width:100%;z-index:60;background:linear-gradient(90deg,var(--accent),var(--a2));transform-origin:0 50%;transform:scaleX(0)}
+h1{background:linear-gradient(90deg,var(--ink),var(--accent),var(--a2),var(--ink));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:rise .8s both,shine 8s linear infinite}
+@keyframes shine{to{background-position:-300% 0}}
+@keyframes rise{from{opacity:0;translate:0 28px}}
+#hero>div>div:last-child>*{animation:rise .8s both}
+#hero>div>div:last-child>h1{animation:rise .8s both,shine 8s linear infinite}
+#hero p:nth-of-type(1){animation-delay:.1s}#hero p:nth-of-type(2){animation-delay:.2s}#hero p:nth-of-type(3){animation-delay:.3s}
+#hero>div>div:last-child>div{animation-delay:.45s}
+#hero>div>div:first-child{box-shadow:0 24px 70px #5b3fe566;animation:rise 1s both,float 6s 1s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-14px)}}
+h2::after{content:"";display:block;width:0;height:3px;margin-top:8px;border-radius:3px;background:linear-gradient(90deg,var(--accent),var(--a2));transition:width .9s .3s}
+.in h2::after{width:56px}
+.reveal{opacity:0;translate:0 40px;transition:opacity .8s,translate .8s}.reveal.in{opacity:1;translate:none}
+#skills>div>div>div,#tools>div>div>div,#projects>div>div>div,#hero a{transition:translate .3s,box-shadow .3s,border-color .3s,background-color .3s,opacity .3s}
+#skills>div>div>div:hover,#tools>div>div>div:hover{translate:0 -5px;border-color:var(--accent);box-shadow:0 10px 24px #2447d833}
+#projects>div>div>div:hover{translate:0 -10px;box-shadow:0 22px 44px #2447d833}
+#projects a:has(img){overflow:hidden}
+#projects img,#experience img{transition:transform .6s}
+#projects>div>div>div:hover img{transform:scale(1.09)}#experience a:hover img{transform:scale(1.12) rotate(4deg)}
+#hero>div>div:last-child>div:nth-of-type(1) a{border-radius:99px}
+#hero>div>div:last-child>div:nth-of-type(1) a:first-child{background:linear-gradient(90deg,#2447d8,#8b3df0);color:#fff;border:0}
+#hero>div>div:last-child a:hover{translate:0 -3px}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important}.reveal{opacity:1;translate:none}}
+</style>
+<div id="bar"></div>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll('section:not(#hero)').forEach(s=>{s.classList.add('reveal');io.observe(s)});
+addEventListener('scroll',()=>{const d=document.documentElement;document.getElementById('bar').style.transform=`scaleX(${d.scrollTop/(d.scrollHeight-d.clientHeight)})`},{passive:true});
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+<style>
+:root{--bg:#080a18;--card:#ffffff0d;--ink:#f5f6ff;--mute:#b3b8d4;--line:#ffffff1f;--accent:#7cc4ff;--a2:#e879f9;--on:#080a18;color-scheme:dark}
+body::before{background:radial-gradient(circle at 15% 20%,#4f46e566,transparent 34%),radial-gradient(circle at 85% 30%,#db277755,transparent 32%),radial-gradient(circle at 50% 85%,#0891b255,transparent 36%)}
+nav{background:#080a18b8;backdrop-filter:blur(16px)}h1,h2,h3,nav>div>div>a{font-family:Sora,Manrope,sans-serif}
+h2{font-size:clamp(26px,4vw,36px);background:linear-gradient(90deg,#7cc4ff,#c4a5ff,#f9a8d4);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2::after{background:linear-gradient(90deg,#22d3ee,#e879f9)}
+#skills>div>div>div,#tools>div>div>div{--c:#22d3ee;border-color:color-mix(in srgb,var(--c) 55%,transparent);background:color-mix(in srgb,var(--c) 14%,transparent)}
+#skills>div>div>div:nth-child(5n+2),#tools>div>div>div:nth-child(5n+2){--c:#a78bfa}
+#skills>div>div>div:nth-child(5n+3),#tools>div>div>div:nth-child(5n+3){--c:#f472b6}
+#skills>div>div>div:nth-child(5n+4),#tools>div>div>div:nth-child(5n+4){--c:#fbbf24}
+#skills>div>div>div:nth-child(5n),#tools>div>div>div:nth-child(5n){--c:#34d399}
+#projects>div>div>div,#experience>div>div>div,#qualifications>div>div>div{border:1px solid transparent;border-radius:20px;background:linear-gradient(#12152a,#12152a) padding-box,linear-gradient(135deg,#22d3ee88,#a78bfa55,#f472b688) border-box}
+#experience>div>div>div{padding:24px;margin-bottom:20px}#qualifications>div>div>div{padding:24px}
+#hero>div>div:first-child{border-radius:28px;border:3px solid transparent;background:linear-gradient(135deg,#22d3ee,#a78bfa,#f472b6) border-box}
+.social a{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;color:#fff;font-size:21px;background:var(--c)}
+.social a:hover{color:#fff;box-shadow:0 10px 26px #a78bfa77}
+</style>
+</body></html>
